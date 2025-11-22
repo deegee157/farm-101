@@ -1,0 +1,8 @@
+const hamburger = document.getElementById("hamburger");
+const navlinks = document.getElementById("nav-links");
+
+if (hamburger && navlinks) {
+  hamburger.addEventListener("click", () => {
+    navlinks.classList.toggle("show");
+  });
+}
